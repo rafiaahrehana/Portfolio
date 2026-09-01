@@ -12,7 +12,7 @@ export default function Experience() {
           <div key={entry.title} className="flex gap-4 px-6 py-5">
             <GitCommit className="w-4 h-4 text-slate-600 mt-1 shrink-0" />
             <div>
-              <p className="font-mono text-xs text-slate-500">{entry.when}</p>
+              {entry.when && <p className="font-mono text-xs text-slate-500">{entry.when}</p>}
               <p className="text-stone-200 mt-1">{entry.title}</p>
               <p className="text-stone-500 text-sm">{entry.place}</p>
               {entry.detail && (

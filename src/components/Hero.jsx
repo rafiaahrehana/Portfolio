@@ -1,7 +1,13 @@
 import React from "react";
-import { MapPin, ChevronRight } from "lucide-react";
+import { MapPin, ChevronRight, Github, Linkedin, Mail } from "lucide-react";
 import { profile } from "../data/content";
 import rehanaPhoto from "../assets/rehana-photo.jpeg";
+
+const socialLinks = [
+  { icon: Github, label: "GitHub", href: profile.githubUrl },
+  { icon: Linkedin, label: "LinkedIn", href: profile.linkedinUrl },
+  { icon: Mail, label: "Email", href: `mailto:${profile.email}` },
+];
 
 export default function Hero({ onNavigate }) {
   return (
@@ -18,21 +24,37 @@ export default function Hero({ onNavigate }) {
           <div className="flex flex-wrap items-center justify-center md:justify-start gap-3 mt-8 font-mono text-sm">
             <button
               onClick={() => onNavigate("projects")}
-              className="flex items-center gap-1.5 px-4 py-2 bg-teal-300 text-slate-950 rounded hover:bg-teal-200 transition-colors"
+              className="flex items-center gap-1.5 px-4 py-2 bg-teal-300 text-slate-950 rounded hover:bg-teal-200 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-300"
             >
-              See the projects <ChevronRight className="w-4 h-4" />
+              View Projects <ChevronRight className="w-4 h-4" />
             </button>
             <button
               onClick={() => onNavigate("contact")}
-              className="flex items-center gap-1.5 px-4 py-2 border border-slate-700 rounded text-stone-300 hover:border-slate-500 transition-colors"
+              className="flex items-center gap-1.5 px-4 py-2 border border-slate-700 rounded text-stone-300 hover:border-slate-500 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-300"
             >
               Get in touch
             </button>
           </div>
 
-          <div className="flex items-center justify-center md:justify-start gap-2 mt-6 text-slate-500 text-sm">
-            <MapPin className="w-3.5 h-3.5" />
-            {profile.location}
+          <div className="flex items-center justify-center md:justify-start gap-5 mt-6">
+            <div className="flex items-center gap-2 text-slate-500 text-sm">
+              <MapPin className="w-3.5 h-3.5" />
+              {profile.location}
+            </div>
+            <div className="flex items-center gap-4">
+              {socialLinks.map(({ icon: Icon, label, href }) => (
+                <a
+                  key={label}
+                  href={href}
+                  target={href.startsWith("http") ? "_blank" : undefined}
+                  rel="noreferrer"
+                  aria-label={label}
+                  className="text-slate-500 hover:text-teal-300 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-300 rounded"
+                >
+                  <Icon className="w-4 h-4" />
+                </a>
+              ))}
+            </div>
           </div>
         </div>
 
@@ -41,7 +63,9 @@ export default function Hero({ onNavigate }) {
             <div className="absolute -inset-2 rounded-full border border-teal-300/30" />
             <img
               src={rehanaPhoto}
-              alt={profile.name}
+              alt={`${profile.name}, ${profile.role}`}
+              width="224"
+              height="224"
               className="w-full h-full rounded-full object-cover border-2 border-slate-800"
             />
           </div>

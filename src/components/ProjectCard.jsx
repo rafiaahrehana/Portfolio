@@ -8,7 +8,8 @@ export default function ProjectCard({ project, defaultOpen = false }) {
     <div className="border border-slate-800 rounded-lg bg-slate-900/40 overflow-hidden">
       <button
         onClick={() => setIsOpen((open) => !open)}
-        className="w-full flex items-center justify-between gap-4 px-6 py-5 text-left"
+        aria-expanded={isOpen}
+        className="w-full flex items-center justify-between gap-4 px-6 py-5 text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-teal-300"
       >
         <div>
           <p className="text-stone-100 font-medium">{project.name}</p>
@@ -43,7 +44,7 @@ export default function ProjectCard({ project, defaultOpen = false }) {
               href={project.repoUrl}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-1.5 mt-5 text-xs text-teal-300 hover:text-teal-200"
+              className="inline-flex items-center gap-1.5 mt-5 text-xs text-teal-300 hover:text-teal-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-300 rounded"
             >
               <ExternalLink className="w-3.5 h-3.5" />
               {project.repo}

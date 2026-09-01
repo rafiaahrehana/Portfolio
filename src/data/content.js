@@ -1,10 +1,10 @@
 export const profile = {
   name: "Rehana Akter",
-  role: "Java Full Stack Developer",
+  role: "Java & Full-Stack Developer",
   location: "Dhaka, Bangladesh",
   tagline: "Results-driven, full-stack capable.",
   summary:
-    "I build scalable, user-friendly web applications end to end — Java and Spring Boot on the backend, REST APIs connecting to modern front-end technologies like Angular. My reference project, ZuhooCMS, is a real inventory and transaction system with live dashboards and secured endpoints, not a tutorial clone. I care about clean code and steady problem-solving, and I'm continuing to build that habit through the ldbs-BISEW Java Full Stack Development scholarship program.",
+    "I build scalable web applications using Java, Spring Boot, Angular, and PostgreSQL. My reference project, ZuhooCMS, is a real multi-tenant business management platform with live dashboards and secured endpoints, not a tutorial clone. I care about clean code and steady problem-solving, and I'm continuing to build that habit through the ldbs-BISEW Java Full Stack Development scholarship program.",
   email: "rehanaa2102@gmail.com",
   github: "github.com/rafiaahrehana",
   githubUrl: "https://github.com/rafiaahrehana",
@@ -23,7 +23,7 @@ export const navLinks = [
 export const about = {
   paragraphs: [
     "I came to software from chemistry — an M.Sc. and B.Sc. spent thinking in systems, reactions, and cause and effect. That habit of mind carried over directly: backend development is its own kind of systems thinking, just with requests instead of reagents.",
-    "Over the past year I've been building ZuhooCMS, a business management system, from the database up: designing the schema, securing the API with Spring Security and JWT, and getting an Angular dashboard to reflect changes in real time over WebSocket. I'm now formalizing that experience through a Java Full Stack Development diploma under the ldbs-BISEW IT Scholarship Program, and looking for a Java Full Stack Developer role where I can keep building things that hold up under real use.",
+    "Over the past year I've been building ZuhooCMS, a multi-tenant company management platform, from the database up: designing the schema, securing the API with Spring Security and JWT, and getting an Angular dashboard to reflect changes in real time over WebSocket. I'm now formalizing that experience through a Java Full Stack Development diploma under the ldbs-BISEW IT Scholarship Program, and looking for a Java Full Stack Developer role where I can keep building things that hold up under real use.",
   ],
   achievements: [
     "Completed Java Full Stack Development training with hands-on experience in Java, Spring Boot, REST APIs, and front-end technologies.",
@@ -35,22 +35,64 @@ export const about = {
   ],
 };
 
+// The primary, most technically substantial project — rendered as a full
+// case study rather than a collapsed card. Every claim here is scoped to
+// what's actually implemented; nothing here is a metric or a guess.
+export const featuredProject = {
+  name: "ZuhooCMS",
+  subtitle: "Company Management System — Multi-Tenant SaaS Platform",
+  stack: [
+    "Java",
+    "Spring Boot",
+    "Spring Security",
+    "JWT",
+    "Angular",
+    "PostgreSQL",
+    "MySQL",
+    "JPA / Hibernate",
+    "WebSocket (STOMP)",
+    "Docker",
+  ],
+  repo: "github.com/rafiaahrehana/Project-ZuhooCMS",
+  repoUrl: "https://github.com/rafiaahrehana/Project-ZuhooCMS",
+  liveUrl: null,
+  overview:
+    "ZuhooCMS is a multi-tenant company management platform — a single Spring Boot + Angular system that lets separate organizations run their day-to-day operations (legal, office, finance, IT, HR) on shared infrastructure, with each tenant's data kept isolated.",
+  problem:
+    "Small and mid-sized companies typically juggle separate tools for HR, finance, documents, and internal requests — none of which talk to each other, and none of which are affordable to run per-organization from scratch.",
+  solution:
+    "ZuhooCMS centralizes those workflows into one multi-tenant platform: each organization gets an isolated workspace on the same deployment, with a Spring Boot REST API, an Angular dashboard, and role-based access so the right people see the right modules.",
+  modules: [
+    "Legal & Compliance",
+    "Office Management",
+    "Finance & Accounting",
+    "IT & Technology",
+    "HR & Recruitment",
+    "Requests",
+    "Tasks",
+    "Workflows",
+    "Documents",
+    "Notifications",
+  ],
+  architecture: ["Angular Frontend", "REST API (JWT)", "Spring Boot", "PostgreSQL / MySQL"],
+  features: [
+    "Multi-tenant data model so each organization's records stay isolated on shared infrastructure.",
+    "Role-based dashboards spanning Legal, Office, Finance, IT, and HR modules.",
+    "Cross-module request, task, and workflow tracking with document attachments.",
+    "Live in-app notifications and dashboard updates pushed over STOMP/WebSocket.",
+    "Reporting views built with Chart.js against real transactional data.",
+  ],
+  security:
+    "Every endpoint sits behind Spring Security. Authentication is stateless via JWT, and authorization is role-based — what a user can see and act on depends on their assigned role within their tenant.",
+  database:
+    "Core schemas are modeled in PostgreSQL and MySQL and mapped through Spring Data JPA and Hibernate, with tenant-scoped queries so one organization's data is never visible to another.",
+  challenges:
+    "Keeping tenant data properly isolated while still sharing one codebase and deployment was the central design problem — every query and every JWT claim had to carry tenant context consistently. Getting the Angular dashboard to reflect backend changes in real time meant wiring STOMP over WebSocket end to end rather than falling back on polling.",
+  result:
+    "A working multi-tenant platform covering ten operational modules, with token-based auth, role-based authorization, and a live-updating dashboard — built and maintained as an ongoing personal project, not a course exercise.",
+};
+
 export const projects = [
-  {
-    name: "ZuhooCMS",
-    subtitle: "Business Management System — Web & Backend",
-    stack: ["Java", "Spring Boot", "Spring Security", "JWT", "Angular", "PostgreSQL", "MySQL", "Docker"],
-    repo: "github.com/rafiaahrehana/Project-ZuhooCMS",
-    repoUrl: "https://github.com/rafiaahrehana/Project-ZuhooCMS",
-    points: [
-      "Built a full-stack business management platform: a Spring Boot REST API paired with an Angular admin dashboard.",
-      "Modeled core business workflows — inventory, transactions, user management — across PostgreSQL and MySQL schemas.",
-      "Secured every endpoint with token-based authentication and role-aware authorization.",
-      "Wired up STOMP over WebSocket so dashboard data updates live, without a page refresh.",
-      "Visualized business activity with Chart.js reporting dashboards and a responsive Bootstrap UI.",
-      "Containerized the services with Docker for a consistent dev and deployment setup.",
-    ],
-  },
   {
     name: "ZuhooCMS Mobile",
     subtitle: "Companion Mobile Application",
@@ -67,19 +109,28 @@ export const projects = [
 ];
 
 export const skillGroups = [
-  { title: "Frontend Technologies", items: ["HTML5", "CSS3", "Bootstrap", "Angular"] },
+  { title: "Languages", items: ["Java", "JavaScript", "Dart", "HTML5", "CSS3"] },
   {
-    title: "Backend Technologies",
-    items: ["Spring Boot", "Spring Security", "Spring Data JPA", "Hibernate", "JWT", "Maven", "Node.js"],
+    title: "Backend",
+    items: [
+      "Spring Boot",
+      "Spring Security",
+      "Spring Data JPA",
+      "Hibernate",
+      "JWT",
+      "REST APIs",
+      "Microservices",
+      "Maven",
+      "Node.js",
+    ],
   },
-  { title: "Databases", items: ["PostgreSQL", "MySQL"] },
-  { title: "Programming & Scripting", items: ["Java", "JavaScript"] },
-  { title: "Version Control & CI/CD", items: ["Git", "GitHub", "GitHub Actions", "GitLab CI/CD", "Jenkins"] },
-  { title: "Cloud Platforms", items: ["AWS (basic)"] },
-  { title: "Web Integration", items: ["REST APIs", "JSON", "API Integration", "Microservices"] },
+  { title: "Frontend", items: ["Angular", "Flutter", "Bootstrap", "Responsive UI"] },
+  { title: "Database", items: ["PostgreSQL", "MySQL"] },
+  {
+    title: "Tools & DevOps",
+    items: ["Git", "GitHub", "GitHub Actions", "GitLab CI/CD", "Jenkins", "Docker", "Podman", "AWS (basic)", "Splunk"],
+  },
   { title: "Operating Systems", items: ["Linux", "Windows"] },
-  { title: "Monitoring & Performance", items: ["Splunk"] },
-  { title: "Containerization & DevOps", items: ["Docker", "Podman"] },
 ];
 
 export const timeline = [
@@ -90,11 +141,13 @@ export const timeline = [
     detail: "Sharpening backend fundamentals — Java, Spring Boot, REST APIs, database design — alongside the ZuhooCMS build.",
   },
   {
+    when: null,
     title: "M.Sc. in Chemistry",
     place: "Eden Mohila College, Dhaka",
     detail: null,
   },
   {
+    when: null,
     title: "B.Sc. in Chemistry",
     place: "Eden Mohila College, Dhaka",
     detail: null,
