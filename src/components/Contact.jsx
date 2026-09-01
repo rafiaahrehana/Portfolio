@@ -1,11 +1,10 @@
 import React from "react";
-import { Mail, Phone, Github, Linkedin } from "lucide-react";
+import { Mail, Github, Linkedin } from "lucide-react";
 import SectionHeading from "./SectionHeading.jsx";
 import { profile } from "../data/content";
 
 const contactLinks = [
   { icon: Mail, label: (p) => p.email, href: (p) => `mailto:${p.email}` },
-  { icon: Phone, label: (p) => p.phone, href: (p) => `tel:${p.phoneHref}` },
   { icon: Github, label: (p) => p.github, href: (p) => p.githubUrl },
   { icon: Linkedin, label: (p) => p.linkedin, href: (p) => p.linkedinUrl },
 ];

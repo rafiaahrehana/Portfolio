@@ -6,8 +6,6 @@ export const profile = {
   summary:
     "I build scalable, user-friendly web applications end to end — Java and Spring Boot on the backend, REST APIs connecting to modern front-end technologies like Angular. My reference project, ZuhooCMS, is a real inventory and transaction system with live dashboards and secured endpoints, not a tutorial clone. I care about clean code and steady problem-solving, and I'm continuing to build that habit through the ldbs-BISEW Java Full Stack Development scholarship program.",
   email: "rehanaa2102@gmail.com",
-  phone: "+880 1608-800712",
-  phoneHref: "+8801608800712",
   github: "github.com/rafiaahrehana",
   githubUrl: "https://github.com/rafiaahrehana",
   linkedin: "linkedin.com/in/raf-rehana",
@@ -92,13 +90,11 @@ export const timeline = [
     detail: "Sharpening backend fundamentals — Java, Spring Boot, REST APIs, database design — alongside the ZuhooCMS build.",
   },
   {
-    when: "2022",
     title: "M.Sc. in Chemistry",
     place: "Eden Mohila College, Dhaka",
     detail: null,
   },
   {
-    when: "2020",
     title: "B.Sc. in Chemistry",
     place: "Eden Mohila College, Dhaka",
     detail: null,
