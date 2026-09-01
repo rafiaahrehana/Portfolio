@@ -24,6 +24,7 @@ rehana-portfolio/
         ├── About.jsx
         ├── Skills.jsx
         ├── Projects.jsx
+        ├── FeaturedProject.jsx     # Full case-study layout for the lead project
         ├── ProjectCard.jsx
         ├── Experience.jsx
         ├── Contact.jsx
