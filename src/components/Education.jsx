@@ -3,10 +3,10 @@ import { GitCommit } from "lucide-react";
 import SectionHeading from "./SectionHeading.jsx";
 import { timeline, languages } from "../data/content";
 
-export default function Experience() {
+export default function Education() {
   return (
-    <section id="experience" className="px-4 sm:px-8 py-20 max-w-3xl mx-auto scroll-mt-20">
-      <SectionHeading number="04" title="Experience" />
+    <section id="education" className="px-4 sm:px-8 py-20 max-w-3xl mx-auto scroll-mt-20">
+      <SectionHeading number="05" title="Education" />
       <div className="border border-slate-800 rounded-lg bg-slate-900/40 divide-y divide-slate-800">
         {timeline.map((entry) => (
           <div key={entry.title} className="flex gap-4 px-6 py-5">

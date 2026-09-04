@@ -18,15 +18,18 @@ rehana-portfolio/
     ├── data/
     │   └── content.js          # All site copy (edit this to update content)
     └── components/
+        ├── BackgroundBubbles.jsx
+        ├── CustomCursor.jsx
         ├── Navbar.jsx
         ├── Hero.jsx
         ├── SectionHeading.jsx
         ├── About.jsx
         ├── Skills.jsx
+        ├── Services.jsx
         ├── Projects.jsx
         ├── FeaturedProject.jsx     # Full case-study layout for the lead project
         ├── ProjectCard.jsx
-        ├── Experience.jsx
+        ├── Education.jsx
         ├── Contact.jsx
         └── Footer.jsx
 ```

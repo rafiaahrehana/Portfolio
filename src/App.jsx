@@ -1,11 +1,13 @@
 import React, { useEffect, useState } from "react";
 import BackgroundBubbles from "./components/BackgroundBubbles.jsx";
+import CustomCursor from "./components/CustomCursor.jsx";
 import Navbar from "./components/Navbar.jsx";
 import Hero from "./components/Hero.jsx";
 import About from "./components/About.jsx";
 import Skills from "./components/Skills.jsx";
+import Services from "./components/Services.jsx";
 import Projects from "./components/Projects.jsx";
-import Experience from "./components/Experience.jsx";
+import Education from "./components/Education.jsx";
 import Contact from "./components/Contact.jsx";
 import Footer from "./components/Footer.jsx";
 import { navLinks } from "./data/content";
@@ -39,6 +41,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-slate-950 text-stone-300 font-sans">
+      <CustomCursor />
       <BackgroundBubbles />
       <div className="relative z-10">
         <Navbar activeSection={activeSection} onNavigate={handleNavigate} />
@@ -47,9 +50,10 @@ export default function App() {
         <About />
         <Projects />
         <Skills />
-        <Experience />
+        <Services />
+        <Education />
         <Contact />
-        <Footer />
+        <Footer onNavigate={handleNavigate} />
       </div>
     </div>
   );

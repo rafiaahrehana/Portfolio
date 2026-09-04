@@ -16,7 +16,8 @@ export const navLinks = [
   { id: "about", label: "About" },
   { id: "projects", label: "Projects" },
   { id: "skills", label: "Skills" },
-  { id: "experience", label: "Experience" },
+  { id: "services", label: "Services" },
+  { id: "education", label: "Education" },
   { id: "contact", label: "Contact" },
 ];
 
@@ -131,6 +132,41 @@ export const skillGroups = [
     items: ["Git", "GitHub", "GitHub Actions", "GitLab CI/CD", "Jenkins", "Docker", "Podman", "AWS (basic)", "Splunk"],
   },
   { title: "Operating Systems", items: ["Linux", "Windows"] },
+];
+
+// What I offer — each item maps directly to a skill/tool already listed
+// above or demonstrated in ZuhooCMS. Nothing here is aspirational.
+export const services = [
+  {
+    icon: "Server",
+    title: "Backend Development",
+    description: "REST APIs built with Java and Spring Boot, secured with Spring Security and JWT authentication.",
+  },
+  {
+    icon: "Layers",
+    title: "Full-Stack Applications",
+    description: "End-to-end features connecting an Angular front end to a Spring Boot back end.",
+  },
+  {
+    icon: "Database",
+    title: "Database Design",
+    description: "Relational schemas in PostgreSQL and MySQL, mapped through Spring Data JPA and Hibernate.",
+  },
+  {
+    icon: "ShieldCheck",
+    title: "API Security & Auth",
+    description: "Token-based authentication and role-based authorization for REST endpoints.",
+  },
+  {
+    icon: "MonitorSmartphone",
+    title: "Responsive Frontends",
+    description: "Bootstrap and Angular interfaces that adapt cleanly across devices.",
+  },
+  {
+    icon: "Box",
+    title: "Containerized Setups",
+    description: "Docker-based development and deployment environments for consistent builds.",
+  },
 ];
 
 export const timeline = [
