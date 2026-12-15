@@ -1,15 +1,15 @@
 export const profile = {
-  name: "Rehana Akter",
+  name: "Rafiaah Rehana",
   role: "Java & Full-Stack Developer",
   location: "Dhaka, Bangladesh",
   tagline: "Results-driven, full-stack capable.",
   summary:
     "I build scalable web applications using Java, Spring Boot, Angular, and PostgreSQL. My reference project, ZuhooCMS, is a real multi-tenant business management platform with live dashboards and secured endpoints, not a tutorial clone. I care about clean code and steady problem-solving, and I'm continuing to build that habit through the ldbs-BISEW Java Full Stack Development scholarship program.",
-  email: "rehanaa2102@gmail.com",
+  email: "rafiaahrehana@gmail.com",
   github: "github.com/rafiaahrehana",
   githubUrl: "https://github.com/rafiaahrehana",
-  linkedin: "linkedin.com/in/raf-rehana",
-  linkedinUrl: "https://linkedin.com/in/raf-rehana",
+  linkedin: "linkedin.com/in/rafiaahrehana",
+  linkedinUrl: "https://linkedin.com/in/rafiaahrehana",
 };
 
 export const navLinks = [
