@@ -5,7 +5,7 @@ export const profile = {
   tagline: "Building scalable applications. Solving real-world problems.",
 
 summary:
-  "I'm a Java and Full-Stack Developer focused on building reliable, scalable web applications using Java, Spring Boot, Angular, and PostgreSQL. I developed ZuhooCMS, an all-in-one multi-tenant SaaS platform that brings business operations together through integrated modules, secure REST APIs, and role-based access control. Through the IsDB-BISEW IT Scholarship Programme, I'm continuously strengthening my software development skills and deepening my understanding of building production-oriented applications.",
+  "I'm a Java Full-Stack Developer focused on building reliable, scalable web applications using Java, Spring Boot, Angular, and PostgreSQL. I developed ZuhooCMS, an all-in-one multi-tenant SaaS platform that brings business operations together through integrated modules, secure REST APIs, and role-based access control. Through the IsDB-BISEW IT Scholarship Programme, I'm continuously strengthening my software development skills and deepening my understanding of building production-oriented applications.",
 
 email: "rafiaahrehana@gmail.com",
   github: "github.com/rafiaahrehana",
