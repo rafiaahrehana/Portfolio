@@ -2,10 +2,12 @@ export const profile = {
   name: "Rafiaah Rehana",
   role: "Java & Full-Stack Developer",
   location: "Dhaka, Bangladesh",
-  tagline: "Results-driven, full-stack capable.",
-  summary:
-    "I build scalable web applications using Java, Spring Boot, Angular, and PostgreSQL. My reference project, ZuhooCMS, is a real multi-tenant business management platform with live dashboards and secured endpoints, not a tutorial clone. I care about clean code and steady problem-solving, and I'm continuing to build that habit through the ldbs-BISEW Java Full Stack Development scholarship program.",
-  email: "rafiaahrehana@gmail.com",
+  tagline: "Building scalable applications. Solving real-world problems.",
+
+summary:
+  "I'm a Java and Full-Stack Developer focused on building reliable, scalable web applications using Java, Spring Boot, Angular, and PostgreSQL. I developed ZuhooCMS, an all-in-one multi-tenant SaaS platform that brings business operations together through integrated modules, secure REST APIs, and role-based access control. Through the IsDB-BISEW IT Scholarship Programme, I'm continuously strengthening my software development skills and deepening my understanding of building production-oriented applications.",
+
+email: "rafiaahrehana@gmail.com",
   github: "github.com/rafiaahrehana",
   githubUrl: "https://github.com/rafiaahrehana",
   linkedin: "linkedin.com/in/rafiaahrehana",
